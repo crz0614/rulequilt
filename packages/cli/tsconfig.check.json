@@ -1,0 +1,8 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "types": ["node"],
+    "paths": { "@rulequilt/core": ["../core/src/index.ts"] }
+  },
+  "include": ["src", "test", "../core/test"]
+}

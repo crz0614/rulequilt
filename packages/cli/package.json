@@ -1,0 +1,15 @@
+{
+  "name": "rulequilt",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "rulequilt": "bin/rulequilt.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit -p tsconfig.check.json"
+  },
+  "dependencies": {
+    "@rulequilt/core": "*"
+  }
+}
